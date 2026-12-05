@@ -1,0 +1,67 @@
+1
+00:00:00,083 --> 00:00:04,208
+Suppose we want every asset
+to fall by a small amount.
+
+2
+00:00:04,375 --> 00:00:06,667
+How much trading is needed?
+
+3
+00:00:06,833 --> 00:00:10,667
+Double every transfer in one closed sequence.
+
+4
+00:00:10,833 --> 00:00:13,833
+Both axes of the trading path double.
+
+5
+00:00:14,000 --> 00:00:16,333
+Its signed area quadruples.
+
+6
+00:00:16,500 --> 00:00:20,875
+At low turnover, that gives
+roughly four times the loss.
+
+7
+00:00:21,042 --> 00:00:24,417
+Can every asset have positive signed area?
+
+8
+00:00:24,583 --> 00:00:27,375
+With two-way trades, look at the network.
+
+9
+00:00:27,542 --> 00:00:31,375
+Each connected component must
+have at least three assets.
+
+10
+00:00:31,542 --> 00:00:34,500
+That condition also suffices.
+
+11
+00:00:34,667 --> 00:00:41,083
+Assume positive capacity. No intermediate
+price equality or session rule binds.
+
+12
+00:00:41,250 --> 00:00:46,208
+Minimum turnover scales with the
+square root of a small loss target.
+
+13
+00:00:46,375 --> 00:00:50,667
+Four times the target takes
+about twice the turnover.
+
+14
+00:00:50,833 --> 00:00:55,625
+For two assets at half coverage, the
+leading areas cancel in the mean.
+
+15
+00:00:55,792 --> 00:00:59,917
+The exponent can change to
+one third or one quarter.

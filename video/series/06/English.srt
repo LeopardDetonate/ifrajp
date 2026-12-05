@@ -1,0 +1,64 @@
+1
+00:00:00,083 --> 00:00:05,250
+Obizhaeva and Wang studied how
+liquidity recovers after a trade.
+
+2
+00:00:05,417 --> 00:00:08,667
+Here a price rises above its benchmark.
+
+3
+00:00:08,833 --> 00:00:11,458
+What happens when trading stops?
+
+4
+00:00:11,625 --> 00:00:14,708
+With activity alone, the price stands still.
+
+5
+00:00:14,875 --> 00:00:18,583
+Add a calendar clock, and the
+gap shrinks during the pause.
+
+6
+00:00:18,750 --> 00:00:22,708
+Does the possibility of a
+market-wide loss survive?
+
+7
+00:00:22,875 --> 00:00:25,708
+Use one calendar rate for all assets.
+
+8
+00:00:25,875 --> 00:00:28,958
+Cover the network with trading triangles.
+
+9
+00:00:29,125 --> 00:00:35,667
+On each triangle, nine equal transfers at a
+constant rate cancel the calendar moment.
+
+10
+00:00:35,833 --> 00:00:41,000
+Join the patterns. Every asset has
+positive area and can lose value.
+
+11
+00:00:41,167 --> 00:00:46,458
+Minimum turnover still has the order
+of the square root of a small target.
+
+12
+00:00:46,625 --> 00:00:50,167
+Different recovery rates
+can change that conclusion.
+
+13
+00:00:50,333 --> 00:00:55,167
+In this two-asset example, unequal
+clocks give a first-order effect.
+
+14
+00:00:55,333 --> 00:00:59,917
+Both losses are now proportional
+to turnover at leading order.

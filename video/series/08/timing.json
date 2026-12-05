@@ -1,0 +1,125 @@
+{
+  "starts": [
+    0,
+    299,
+    629,
+    949,
+    1121
+  ],
+  "frames": 1440,
+  "cues": [
+    {
+      "scene": 0,
+      "text": "Give ten assets hypothetical daily price limits.",
+      "frame": 0,
+      "end": 100,
+      "begin_sample": 3390,
+      "end_sample": 91699
+    },
+    {
+      "scene": 0,
+      "text": "Each band extends 25% either way from the previous close.",
+      "frame": 100,
+      "end": 224,
+      "begin_sample": 103421,
+      "end_sample": 215625
+    },
+    {
+      "scene": 0,
+      "text": "How many can close at the floor twice?",
+      "frame": 224,
+      "end": 299,
+      "begin_sample": 229491,
+      "end_sample": 285556
+    },
+    {
+      "scene": 1,
+      "text": "Form five pairs.",
+      "frame": 299,
+      "end": 351,
+      "begin_sample": 303216,
+      "end_sample": 340678
+    },
+    {
+      "scene": 1,
+      "text": "In each pair, one price closes at 75%, then 56.25%.",
+      "frame": 351,
+      "end": 510,
+      "begin_sample": 354236,
+      "end_sample": 502077
+    },
+    {
+      "scene": 1,
+      "text": "The five compensators pass four cents each around a cycle.",
+      "frame": 510,
+      "end": 629,
+      "begin_sample": 515060,
+      "end_sample": 616611
+    },
+    {
+      "scene": 2,
+      "text": "Could all ten do it?",
+      "frame": 629,
+      "end": 681,
+      "begin_sample": 633864,
+      "end_sample": 669090
+    },
+    {
+      "scene": 2,
+      "text": "If all ten end day one at the floor, the next ceiling is below the benchmark.",
+      "frame": 681,
+      "end": 808,
+      "begin_sample": 684507,
+      "end_sample": 799413
+    },
+    {
+      "scene": 2,
+      "text": "The sum of squares cannot fall. At least one price must stay flat or rise.",
+      "frame": 808,
+      "end": 949,
+      "begin_sample": 812958,
+      "end_sample": 936860
+    },
+    {
+      "scene": 3,
+      "text": "Five are possible. Ten are impossible.",
+      "frame": 949,
+      "end": 1031,
+      "begin_sample": 952451,
+      "end_sample": 1022550
+    },
+    {
+      "scene": 3,
+      "text": "Six through nine remain open in the paper.",
+      "frame": 1031,
+      "end": 1121,
+      "begin_sample": 1036081,
+      "end_sample": 1108559
+    },
+    {
+      "scene": 4,
+      "text": "A path proves possibility. A bound can rule a target out.",
+      "frame": 1121,
+      "end": 1233,
+      "begin_sample": 1124698,
+      "end_sample": 1223945
+    },
+    {
+      "scene": 4,
+      "text": "Distance measures the trading still needed.",
+      "frame": 1233,
+      "end": 1314,
+      "begin_sample": 1236327,
+      "end_sample": 1305853
+    },
+    {
+      "scene": 4,
+      "text": "A forecast would also need to explain why traders choose those paths.",
+      "frame": 1314,
+      "end": 1440,
+      "begin_sample": 1318967,
+      "end_sample": 1427839
+    }
+  ],
+  "master_sha256": "787c492d3574c49621ee912eeaa623a892e7299406bc17b24954ec8ac245825e"
+}

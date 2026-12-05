@@ -1,0 +1,234 @@
+{
+  "overview": "6f02914baf86f9b491204ab4890f9da65d1eee49517fd4f1eeaca05dca613b8f",
+  "paper": "1c3a4d71dd98afd64fb7f389c91cc6cef69ee859c25b766616e093ae26ec195f",
+  "manifest": "646a53fa8b32adbb93a417fa52d4b63b42d38925693ad36d9f754e37d3bdc9b0",
+  "references": "b59a07e5eecfc701c1e11635ad248ecca19f610c44c088391f21daa79852c412",
+  "format": "H.264 1920x1080 CFR 24 yuv420p BT.709 faststart / AAC en-GB 48 kHz",
+  "episodes": [
+    {
+      "id": "00",
+      "sha256": "30768385eaf0ef201964e61aa952dd944d18ae0bcff9f7b7b72f1e7b84422f70",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 12,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          49,
+          224,
+          384,
+          720,
+          1039,
+          1018,
+          1172,
+          1439
+        ],
+        "maximum_rgb_mae": 0.45303,
+        "sample_peak": 0.79649,
+        "minimum_cue_rms": 0.12975,
+        "minimum_master_correlation": 0.88598
+      }
+    },
+    {
+      "id": "01",
+      "sha256": "11562d58765b3a7e166a0338906460813e238be62b3d26898537589a45b21788",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 15,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          51,
+          232,
+          404,
+          720,
+          784,
+          1069,
+          1218,
+          1439
+        ],
+        "maximum_rgb_mae": 0.45475,
+        "sample_peak": 0.79508,
+        "minimum_cue_rms": 0.12984,
+        "minimum_master_correlation": 0.88448
+      }
+    },
+    {
+      "id": "02",
+      "sha256": "e78f493bf481baebd014b5afa10780cb012064be2dd0be9612c77605fe1efb07",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 12,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          47,
+          214,
+          366,
+          720,
+          1051,
+          1030,
+          1179,
+          1439
+        ],
+        "maximum_rgb_mae": 0.40482,
+        "sample_peak": 0.79634,
+        "minimum_cue_rms": 0.12946,
+        "minimum_master_correlation": 0.88531
+      }
+    },
+    {
+      "id": "03",
+      "sha256": "cf20ca23a095026f5fcff00271471047632125f0a3b5465a8bd6b501b62ad85c",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 14,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          46,
+          211,
+          384,
+          720,
+          1094,
+          1067,
+          1220,
+          1439
+        ],
+        "maximum_rgb_mae": 0.41299,
+        "sample_peak": 0.79526,
+        "minimum_cue_rms": 0.12023,
+        "minimum_master_correlation": 0.87555
+      }
+    },
+    {
+      "id": "04",
+      "sha256": "ed13f83843bfe8e55ee2229f62db671cac8be95cd8ec790d0c49cf69831c5df8",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 13,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          56,
+          258,
+          399,
+          720,
+          673,
+          970,
+          1150,
+          1439
+        ],
+        "maximum_rgb_mae": 0.69347,
+        "sample_peak": 0.79548,
+        "minimum_cue_rms": 0.12946,
+        "minimum_master_correlation": 0.88682
+      }
+    },
+    {
+      "id": "05",
+      "sha256": "18accaaac1e5ad1a38163af4fc13553feedfda832c894ebaeeaec0336ec205ce",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 15,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          49,
+          224,
+          380,
+          720,
+          1156,
+          1125,
+          1274,
+          1439
+        ],
+        "maximum_rgb_mae": 0.51682,
+        "sample_peak": 0.79483,
+        "minimum_cue_rms": 0.13075,
+        "minimum_master_correlation": 0.88403
+      }
+    },
+    {
+      "id": "06",
+      "sha256": "a690e5ffc672960cd4e77378e3693ab77505b509b371d08913f6dbf96c28e7b4",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 14,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          53,
+          241,
+          412,
+          720,
+          808,
+          1055,
+          1198,
+          1439
+        ],
+        "maximum_rgb_mae": 0.41155,
+        "sample_peak": 0.79492,
+        "minimum_cue_rms": 0.12811,
+        "minimum_master_correlation": 0.87918
+      }
+    },
+    {
+      "id": "07",
+      "sha256": "2c31a90f31a8e454ee55c8753229fc4745413a7f4250dae72a333ddd0693b059",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 14,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          41,
+          187,
+          317,
+          720,
+          648,
+          964,
+          1148,
+          1439
+        ],
+        "maximum_rgb_mae": 0.72399,
+        "sample_peak": 0.79624,
+        "minimum_cue_rms": 0.12797,
+        "minimum_master_correlation": 0.88927
+      }
+    },
+    {
+      "id": "08",
+      "sha256": "f4c7f9c12035795c3c03128d9aa9886c492bbaea23fd2968b1763cf816700480",
+      "frames": 1440,
+      "seconds": 60.0,
+      "cues": 14,
+      "media": {
+        "decoded": 1440,
+        "shot_samples": [
+          0,
+          57,
+          260,
+          464,
+          720,
+          898,
+          1080,
+          1201,
+          1439
+        ],
+        "maximum_rgb_mae": 0.53132,
+        "sample_peak": 0.79481,
+        "minimum_cue_rms": 0.13203,
+        "minimum_master_correlation": 0.88478
+      }
+    }
+  ]
+}

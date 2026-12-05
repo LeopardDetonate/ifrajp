@@ -1,0 +1,293 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Can Markets Crash Without News? · Siyuan Ye</title>
+  <meta name="description" content="A path criterion determines when balanced trades can cause a crash. Explore turnover bounds, distance to crisis and nine short films.">
+  <link rel="canonical" href="https://siyuan-chat.github.io/market-crash-reachability/">
+  <meta name="citation_title" content="When Can Markets Crash Without News?">
+  <meta name="citation_author" content="Siyuan Ye">
+  <meta name="citation_publication_date" content="2026/12/16">
+  <meta name="citation_pdf_url" content="https://siyuan-chat.github.io/market-crash-reachability/paper.pdf">
+  <meta name="citation_fulltext_html_url" content="https://siyuan-chat.github.io/market-crash-reachability/paper.html">
+  <meta property="og:title" content="When Can Markets Crash Without News?">
+  <meta name="author" content="Siyuan Ye">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siyuan-chat.github.io/market-crash-reachability/">
+  <meta property="og:description" content="Trading can cause a crash with fixed fundamentals. Explore the path criterion, the required turnover and distance to crisis.">
+  <meta property="og:image" content="https://siyuan-chat.github.io/market-crash-reachability/share.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Two computed price paths for asset B under opposite trade orders, from the paper by Siyuan Ye.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="When Can Markets Crash Without News?">
+  <meta name="twitter:description" content="Explore trading paths, limits on market losses and the trading needed to reach a crisis.">
+  <meta name="twitter:image" content="https://siyuan-chat.github.io/market-crash-reachability/share.png">
+  <meta name="twitter:image:alt" content="Forward and reverse prices of B in the three-asset model.">
+  <meta name="theme-color" content="#080e12">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="screen.css">
+  <link rel="stylesheet" href="experiments.css">
+  <script defer src="experiments.js"></script>
+  <script defer src="app.js?v={{revision}}"></script>
+  <noscript><style>
+    #demo .tabs, .chapters, #close { display:none }
+    #study, #film, .cinema { display:block }
+  </style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <a href="index.html" class="brand"><img src="mark.svg" width="34" height="34" alt="">Market reachability</a>
+  <nav aria-label="Main sections">
+    <a href="#films">Films ↓</a><a href="#findings">Findings</a>
+    <a href="#explore">Explore</a><a href="{{repo}}">GitHub ↗</a>
+  </nav>
+</header>
+<main id="main">
+ <div id="landing">
+  <section class="hero" aria-labelledby="title">
+   <div class="intro">
+    <p class="eyebrow">Ten assets · No price bands</p>
+    <h1 id="title">When Can <br>Markets Crash <br><em>Without News?</em></h1>
+    <p class="lede">In this model, <strong>all ten prices can fall by half.</strong> Fundamentals stay fixed. For each asset, the group buys and sells equal dollar amounts.</p>
+    <div class="actions">
+      <a class="play" id="watch" href="#film"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 0 12 7 1 14Z"/></svg>Watch overview <small>3:20</small></a>
+      <a href="paper.html">Read paper (HTML)</a>
+    </div>
+    <div class="links" role="group" aria-label="Preprint repositories">
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7622079">SSRN ↗</a>
+      <a href="https://zenodo.org/records/25283195">Zenodo ↗</a>
+    </div>
+   </div>
+   <figure id="demo">
+    <p class="eyebrow">3 assets · 9 overlapping trades · 20¢ each</p>
+    <div class="top">
+      <h2 class="chartTitle">Order changes returns</h2>
+      <div class="tabs" aria-label="Choose an asset" role="group">
+        <button type="button" data-asset="A" aria-pressed="false">A</button>
+        <button type="button" data-asset="B" aria-pressed="true">B</button>
+        <button type="button" data-asset="C" aria-pressed="false">C</button>
+      </div>
+      <noscript>Asset B</noscript>
+    </div>
+    {{preview}}
+    <figcaption>Later trades in an asset weaken earlier price impacts. When trading stops, prices stop moving.
+      <a id="run" href="?schedule=overlap&amp;cents=20&amp;asset=B#trades">Full experiment ↗</a>
+    </figcaption>
+   </figure>
+  </section>
+  <section id="findings" class="section">
+    <div class="row"><h2>How far can prices fall?</h2><small>Three model results</small></div>
+    <div class="tri">
+      <a href="#halving"><strong>50%</strong>
+        <p>All ten can fall this far together. A 70% fall in all ten is impossible in the same model.</p>
+        <span class="tag">Construction &amp; bound ↗</span></a>
+      <a href="derivations.html#t140"><strong>9 of 10</strong>
+        <p>In a separate construction, nine prices can come arbitrarily close to zero.</p>
+        <span class="tag">Analytical construction ↗</span></a>
+      <a href="#limits"><strong class="gold">5 of 10</strong>
+        <p>Five assets can close at the lower limit twice under rolling ±25% bands. Whether six can remains open.</p>
+        <span class="tag">Interval-verified example ↗</span></a>
+    </div>
+  </section>
+  <section class="section" id="films">
+    <div class="row"><h2 id="episodes">Watch by section</h2><small>9 films · 1 min each</small></div>
+    <div class="movies">{{directory}}</div>
+  </section>
+  <section class="section library" id="explore">
+    <div>
+      <h2>Where this paper fits</h2>
+      <p>Earlier work studies information, impact and liquidity recovery. This paper asks which losses balanced trades can cause and how much additional trading would reach a crisis.</p>
+      <div class="textlinks"><a href="#prior-work">Earlier research ↗</a><a href="derivations.html">Derivations ↗</a><a href="paper.pdf" download>Download PDF ↓</a></div>
+    </div>
+    <div>
+      <details class="drawer" id="experiments">
+        <summary>Four experiments</summary>
+        <div class="textlinks">
+          <a href="#trades">Trade order ↗</a><a href="#bound">Common loss ↗</a>
+          <a href="#network">Trading networks ↗</a><a href="#distance">Distance to crisis ↗</a>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary>Proofs and open questions</summary>
+        <div class="textlinks">
+          <a href="#results">Results ↗</a><a href="#framework">Mathematics ↗</a>
+          <a href="#open">Open questions ↗</a><a href="guide.html">Notation ↗</a><a href="{{repo}}/tree/main/formal">Lean 4 proofs ↗</a><a href="{{repo}}/blob/main/REPRODUCE.md">Reproduce ↗</a>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary>Cite this paper</summary>
+        <div class="textlinks"><a href="paper.bib" download>BibTeX ↗</a><a href="#cite">Citation details ↗</a></div>
+      </details>
+    </div>
+  </section>
+ </div>
+ <div id="study">
+  <nav aria-label="Study navigation" class="wrap jump">
+    <a href="#main">← Overview</a><a href="#experiments">Experiments</a><a href="#results">Results</a>
+    <a href="#framework">Mathematics</a><a href="#prior-work">Prior work</a>
+    <a href="#open">Open problems</a><a href="#resources">Resources</a>
+  </nav>
+  <section class="wrap band" id="trades">{{trades}}</section>
+  <section id="results" class="wrap band">
+    <div class="heading"><h2>Key findings</h2><a href="{{repo}}/blob/main/docs/RESULTS_AND_EVIDENCE.md">Results and evidence ↗</a></div>
+    <p class="scope">The [[thm:path|path criterion]] tests whether trades reach a specified depth and breadth of loss. The [[thm:exact-critical|turnover law]] gives the leading cost of small losses. From any current state, the [[def:distance|distance to crisis]] measures the additional turnover needed to reach the target and close the dollar ledgers.</p>
+    <div class="findings">
+      <div id="halving"><h3><b>50%</b> common decline</h3>
+        <p>All ten prices can fall by half. A 70% decline in all ten is impossible in this example.</p>
+        <details><summary>Analytical proof and parameters</summary>
+          <p>Complete graph, no bands, N = 10, p = 0, F = η = 1. The proof uses K = 4 × 10⁻¹⁸, T = 40 and M = 2 × 10¹⁹. This sufficient budget has no market calibration. The separate numerical replay uses K = 1/75 and M = 6,000.</p>
+          <p>[[thm:tenhalf|Construction]] · [[thm:aggregate|Bound]]</p>
+        </details>
+        <div class="links">[[04|Watch EP04]]<a href="derivations.html#t102">Derivation</a></div>
+      </div>
+      <div><h3><b>90%</b> coverage</h3>
+        <p>For nine prices to approach zero with fixed finite resources, the impact exponent must be below one.</p>
+        <details><summary>Analytical family and parameters</summary>
+          <p>For p ≥ 0 in a complete ten-asset market, some fixed recovery strength and finite trading limits suffice exactly when p &lt; 1. At p = 1, the lower bound on shares sold grows by log 2 with each halving.</p>
+          <p>The nine targets share a price ratio that tends to zero across paths. The tenth carries the remaining weight. Here p = 0, K = 10⁻¹⁷, T = 200 and M = 10²⁰.</p>
+          <p>[[thm:critical|Theorem 4.1]] · [[thm:nine|Nine-target proof]] · [[thm:nine-general|Power-law extension]]</p>
+        </details>
+        <div class="links">[[04|Watch EP04]]<a href="derivations.html#t140">Derivation</a></div>
+      </div>
+      <div id="limits"><h3><b>5–9</b> assets</h3>
+        <p>Five can close at the lower limit twice. Ten cannot. The exact maximum remains open.</p>
+        <details><summary>Proved bounds and trading rules</summary>
+          <p>Complete graph, ten assets, p = 0 and K = 2. In each of two sessions of length 20, prices stay within ±25% of the previous close. Class C₁ requires one direction per asset at a time. Turnover, rates and inventories are finite, with no further fixed budget.</p>
+          <p>[[thm:paired-limits|Paired construction]] · [[cor:breadth|Breadth]] · [[cor:at-most-n-minus-one|Exclusion]]</p>
+        </details>
+        <div class="links">[[08|Watch EP08]]<a href="derivations.html#t160">Derivation</a></div>
+      </div>
+    </div>
+    <p class="note">A [[thm:two|separate interval-checked path]] with nine excursions per pair and a final cycle of five 4¢ transfers among compensators lowers the equal-weight geometric price index by more than 16%. The 88-cycle illustration uses a different schedule.</p>
+  </section>
+  <section id="prior-work" class="wrap band">
+    <div class="heading"><h2>Where this paper fits</h2>[[00|Watch the prologue ↗]]</div>
+    <div class="prior">{{prior}}</div>
+    <figure class="map">
+      <div><small>01 &nbsp; Price changes</small>[[00|Trading → information]]<a href="sources.html#GennotteLeland1990">Hedging and inference</a></div>
+      <div><small>02 &nbsp; After a trade</small>[[06|Impact → recovery]]<a href="sources.html#ObizhaevaWang2013">Liquidity and execution</a></div>
+      <div><small>03 &nbsp; This paper</small>[[01|Balanced dollars → which prices?]]<a href="sources.html#HuangWang2009">Timing and paired flows</a></div>
+      <figcaption>Conceptual comparison. Arrows relate the questions in the literature. The price paths in the experiments are model calculations.</figcaption>
+    </figure>
+    <div class="links">[[sec:intro|Related work in the introduction]]<a href="sources.html">Explore the sources</a>[[app:scope|Appendix A · Model conventions]]</div>
+  </section>
+  <section class="wrap band" id="bound">{{bound}}<div class="links">[[04|Watch EP04]]</div></section>
+  <section class="wrap band" id="framework">
+    <div class="heading"><h2>Mathematical framework</h2><a href="derivations.html">Overview derivations ↗</a></div>
+    <details id="activity" class="theory">
+      <summary><b>Activity-driven recovery</b><span>When the group stops trading, prices stand still in the baseline model.</span></summary>
+      <p>Each purchase is funded by a simultaneous sale. For asset i, X is the group’s net purchases in dollars and A counts both purchases and sales. F is fixed. The impact response g is positive.</p>
+      [[math|dS_i=\frac{g(S_i)}{S_i}\,dX_i-\kappa(S_i-F)\,dA_i]]
+      <p>Buying B for 20¢ and selling it for 20¢ leaves its price about 3.3% lower at p = K = 1. The two legs exchange different numbers of shares. Starting at the benchmark without external cash flows, a round trip that restores the initial holdings cannot earn a cash profit.</p>
+      <div class="links">[[01|EP01 · Introduction]][[02|EP02 · Costs]][[eq:model|§2 · Dynamics]][[cor:dissipation|Dissipation]]<a href="derivations.html#t16">Share counts</a></div>
+    </details>
+    <details id="geometry" class="theory">
+      <summary><b>Geometry of trading paths</b><span>Reversing a closed sequence flips its signed area exactly.</span></summary>
+      <p>The coordinate Φ separates direct flow from recovery. After the dollar ledgers close, the integral of net buys against activity gives the leading term of log loss at small paired turnover M. Here D<sub>F</sub> is the benchmark depth scale.</p>
+      [[math|\Phi(S)=\int_F^S\frac{v}{g(v)}\,dv]]
+      [[math|L_i=\frac{\kappa}{D_F}\int X_i\,dA_i+O(M^3)]]
+      <p>At 2¢ per sequential transfer the area predicts 4.00 log basis points of loss for B. The exact model gives about 3.77. The corresponding overlapping execution gives about 2.40.</p>
+      <div class="links">[[03|EP03 · Reversal]][[eq:phi|§2 · Coordinate]][[thm:area|§3 · Expansion]][[cor:reversal|Reversal]]<a href="index.html?schedule=sequential&amp;cents=2&amp;asset=B#trades">Replay B · 2¢ sequential</a></div>
+    </details>
+    <details id="global" class="theory">
+      <summary><b>Global reachability</b><span>The price floor for the market as a whole can leave room for deep losses on a subset.</span></summary>
+      <p>With all ratios starting at one and p below two, paired flows cancel in Q. At its floor every price ratio is at most one, so recovery cannot drive Q lower. At least one ratio stays above or at the following threshold at each instant. Its identity can change.</p>
+      [[math|Q=\sum_i x_i^{2-p}\ge1,\qquad \max_i x_i\ge N^{-1/(2-p)}]]
+      <p>The ten-asset example permits a common 50% fall. Nine prices can approach zero in a separate family. A floor for an individual asset requires its own assumptions. The rolling-band construction uses pairs to meet two consecutive limits.</p>
+      <div class="links">[[04|EP04 · Common loss]][[08|EP08 · Bands]][[thm:aggregate|Aggregate proof]][[thm:tenhalf|§4 · Ten]][[thm:nine|Nine]][[thm:paired-limits|Pairs]][[thm:two|Interval example]]<a href="#bound">Test a target</a></div>
+    </details>
+    <details id="capacity" class="theory" open>
+      <summary><b>Graph capacity and robustness</b><span>The trading network determines whether signed area can support the required coverage.</span></summary>
+      <p>With positive area capacity and no binding intermediate price equalities or session rules, quadrupling a sufficiently small loss target roughly doubles the required turnover.</p>
+      [[math|M_{\rm crit}=\sqrt{\frac{D_F}{\kappa\Gamma_\alpha}}\,\sqrt{\delta}+O(\delta)]]
+      <p>At half coverage with two assets, the areas cancel in the mean. Required turnover scales as the cube root of the target for 0 ≤ p &lt; 1 and the fourth root for p = 1.</p>
+      <div class="links">[[05|EP05 · Turnover]][[thm:exact-critical|§5 · Critical turnover]][[cor:degenerate|Two-asset cases]]</div>
+      <div id="network">{{network}}</div>
+      <div id="robustness"><h3>What changes during a pause?</h3>
+      <p>Add a common calendar recovery rate ρ. During a pause a price gap y now satisfies</p>
+      [[math|y(t)=y(0)e^{-\rho t}]]
+      <p>Suppose every vertex lies on a triangle and the common rate is finite and nonnegative. On each selected triangle, nine equal transfers at a constant rate cancel the calendar moment in the second-order term while preserving positive signed area. Concatenate these closed patterns across a triangle cover. With a positive horizon and positive inventory and rate caps the full-coverage square-root order survives. Triangle coverage is sufficient here. Unequal rates can produce a first-order loss in a two-asset example.</p>
+      <div class="links">[[06|EP06 · Clocks]][[cor:hybrid-triangles|§6 · Common recovery]][[sec:hetero-calendar|Unequal clocks]]</div></div>
+    </details>
+    <details class="theory" id="remaining">
+      <summary><b>Distance to crisis</b><span>A prefix of completed trades can determine exactly how much turnover remains.</span></summary>
+      <p>Order losses from largest to smallest. The crisis score is the smaller of the mean and the kth-largest log loss. A continuation must meet the target, close all ledgers and respect remaining constraints.</p>
+      [[math|C_\alpha=\min\left(\frac1N\sum_i L_i,L_{(k)}\right),\qquad k=\lceil\alpha N\rceil]]
+      [[math|\mathfrak D_{\alpha,\delta}(t,q)=\inf\{M_f:q_T\in\mathcal K_{\alpha,\delta}\}]]
+      <p>An empty feasible set gives infinite distance. At a finite infimum, a budget equal to the distance works only if the infimum is attained. After eight trades in the example below, a single transfer achieves the lower bound.</p>
+      <div class="links">[[07|EP07 · Distance]][[def:distance|§7 · Definition]][[prop:distance|Bounds]][[thm:budget|Budget test]]<a href="#distance">Step through the example</a></div>
+    </details>
+  </section>
+  <section id="distance" class="wrap band">{{distance}}<div class="links">[[07|Watch EP07]]</div></section>
+  <section id="open" class="wrap band">
+    <div class="heading"><h2>Open problems</h2>[[08|Watch EP08 ↗]]</div>
+    <p class="scope">Open problems under the assumptions of Supplement S4.</p>
+    <ol class="problems">
+      <li><h3>What is the sharp common-loss threshold in the ten-asset halving model?</h3><p>At p = 0 and fixed K₀ = 4 × 10⁻¹⁸, the supremum of the common decline lies between 50% and about 68.38%. [[eq:open-all-bracket|Full-coverage bracket]]</p></li>
+      <li><h3>Can six or more of the same ten assets close at their lower limits in both sessions?</h3><p>Under the rolling ±25% rule with p = 0, K = 2 and class C₁, the maximum lies between five and nine. Resources are finite with no additional fixed budget. [[eq:open-coverage-bracket|Coverage bracket]]</p></li>
+      <li><h3>Which trading sequences attain or approximate a given graph’s area capacity?</h3><p>The sign criterion leaves the optimal value and ordering to be determined on specific graphs. [[sec:open-sharpness|Capacity questions]]</p></li>
+      <li><h3>How fast must the group trade to bring five assets to both lower limits?</h3><p>The two-session model gives a necessary rate and a feasible schedule. The minimum gross share rate between these bounds remains open. [[eq:open-speed-bracket|Rate bounds]]</p></li>
+    </ol>
+    <div class="links"><a href="{{repo}}/issues">Discuss an open problem ↗</a><a href="{{repo}}/blob/main/CONTRIBUTING.md">Report a correction ↗</a></div>
+  </section>
+  <section class="wrap band" id="resources">
+    <h2 id="cite">Citation and resources</h2>
+    <p class="scope">Siyuan Ye (2026). <i>When Can Markets Crash Without News?</i> Final manuscript R03, 16 December. 70 pages.</p>
+    <div class="links">
+      <a href="https://doi.org/10.2139/ssrn.7622079">SSRN 10.2139/ssrn.7622079</a>
+      <a href="https://doi.org/10.5281/zenodo.25283195">Zenodo R03 10.5281/zenodo.25283195</a>
+    </div>
+    <div class="links"><button id="copy-bib" type="button" hidden>Copy BibTeX</button><a href="paper.bib" download>Download .bib ↓</a><a href="{{repo}}/blob/main/CITATION.cff">Citation metadata</a><span role="status" id="bib-status"></span></div>
+    <pre id="bib" tabindex="0">{{bib}}</pre>
+    <div class="links"><a href="paper.html">Read paper (HTML)</a><a href="guide.html">Notation guide</a><a href="paper.pdf" download>Download PDF ↓</a><a href="guide.pdf" download>Download notation guide (PDF) ↓</a><a href="source.zip" download>LaTeX and checks ↓</a><a href="{{repo}}/tree/main/paper">Browse source</a><a href="{{repo}}/blob/main/REPRODUCE.md">Reproduce</a><a href="{{repo}}/tree/main/formal">Lean 4 proofs</a><a href="{{repo}}/blob/main/docs/STATUS.md">Research status</a><a href="{{repo}}/blob/main/docs/VERSIONS.md">Manuscript index</a><a href="{{repo}}/blob/main/LICENSE">Software license</a><a href="{{repo}}/blob/main/NOTICE.md">Rights</a></div>
+  </section>
+  <footer class="wrap band" id="about"><div><h2>About the author</h2><p>Siyuan Ye is an independent researcher. This project studies how trading paths, price impact and recovery constrain market-wide losses.</p></div><div class="links"><a href="https://github.com/Siyuan-chat">GitHub profile ↗</a><a href="{{repo}}/issues">Discussion ↗</a><a href="#main">Back to top ↑</a></div></footer>
+ </div>
+  <section id="film" class="band cinema-band">
+   <div id="series" class="wrap">
+    <div class="player-bar">
+      <a href="?t=0#film" id="overview">Overview · 3:20</a>
+      <a href="#episodes" id="directory">All films</a>
+      <button type="button" id="close" autofocus>Close ×</button>
+    </div>
+    <div class="cinema">
+     <div>
+      <p id="screen-title" aria-live="polite">When Can Markets Crash Without News?</p>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="Cover.png?v={{revision}}" aria-label="When Can Markets Crash Without News?">
+       <source src="When-Can-Markets-Crash-Without-News.mp4?v={{revision}}" type="video/mp4">
+       <track kind="captions" src="english.vtt?v={{revision}}" srclang="en" label="English">
+       <a href="When-Can-Markets-Crash-Without-News.mp4?v={{revision}}">Download the MP4</a>
+      </video>
+      <div hidden id="caption-box" lang="en"></div>
+      <p id="media-status" role="status" hidden>Playback is unavailable here. Try the download or read the transcript below.</p>
+      <div id="original-links" class="links"><a href="When-Can-Markets-Crash-Without-News.mp4?v={{revision}}" download>Download MP4 ↓</a><a href="transcript.html">Transcript</a><a href="derivations.html">Derivations</a><a href="english.vtt?v={{revision}}" download>English captions</a></div>
+      <div id="switches" hidden><button id="prev" type="button">← Previous</button><button id="below" type="button" aria-pressed="false" aria-controls="caption-box">CC below video</button><a id="permalink" href="#series">Episode link</a><button id="copy-link" type="button">Copy link</button><button id="next" type="button">Next →</button></div>
+      <p id="copy-feedback" role="status"></p>
+      {{keys}}
+     </div>
+     <div class="chapters" aria-label="Overview chapters">
+          <button data-time="0"><time>00:00</time>The boundary</button>
+          <button data-time="16"><time>00:16</time>The trading clock</button>
+          <button data-time="43"><time>00:43</time>Order and area</button>
+          <button data-time="70"><time>01:10</time>The aggregate bound</button>
+          <button data-time="102"><time>01:42</time>Constructing the loss</button>
+          <button data-time="140"><time>02:20</time>Why p = 1 matters</button>
+          <button data-time="160"><time>02:40</time>Two lower closes</button>
+          <button data-time="174"><time>02:54</time>Distance to crisis</button>
+     </div>
+     {{notes}}
+    </div>
+   </div>
+  </section>
+</main>
+<footer class="credit">
+  <a href="#about">Siyuan Ye · Independent Researcher</a>
+  <a href="#cite">Final manuscript R03 · 16 December 2026</a>
+</footer>
+<dialog id="player" aria-labelledby="screen-title"></dialog>
+<script type="application/json" id="offline-captions">{{offline}}</script>
+</body>
+</html>

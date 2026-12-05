@@ -1,0 +1,60 @@
+1
+00:00:00,083 --> 00:00:03,917
+Take ten assets with constant impact per share.
+
+2
+00:00:04,083 --> 00:00:07,750
+Their squared price ratios sum to at least one.
+
+3
+00:00:07,917 --> 00:00:12,250
+A seventy percent fall in all
+ten would break that bound.
+
+4
+00:00:12,417 --> 00:00:14,917
+All ten can fall by half.
+
+5
+00:00:15,083 --> 00:00:20,875
+Rotate the largest weight and adjust the
+timing to balance every dollar ledger.
+
+6
+00:00:21,042 --> 00:00:24,333
+Now let one asset absorb the proceeds.
+
+7
+00:00:24,500 --> 00:00:29,292
+How close to zero can the other
+nine go with fixed resources?
+
+8
+00:00:29,458 --> 00:00:34,000
+The exponent p controls the
+impact of selling one share.
+
+9
+00:00:34,167 --> 00:00:38,083
+This integral bounds the
+shares required from below.
+
+10
+00:00:38,250 --> 00:00:43,833
+Below one, the integral stays finite,
+even as the price approaches zero.
+
+11
+00:00:44,000 --> 00:00:47,917
+At one, every halving adds
+the same amount to the bound.
+
+12
+00:00:48,083 --> 00:00:52,750
+The bound grows logarithmically.
+Above one, it grows faster.
+
+13
+00:00:52,917 --> 00:00:59,917
+Only below one can suitable recovery allow
+arbitrarily deep losses with fixed resources.

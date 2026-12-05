@@ -1,0 +1,233 @@
+[
+  [
+    [
+      "Can prices move without a headline?",
+      "David Romer showed how trading can reveal information that other investors lack."
+    ],
+    [
+      "Suppose investors learn from prices.",
+      "Gennotte and Leland showed how modest hedging can then trigger a sharp price break."
+    ],
+    [
+      "What happens after a trade?",
+      "Obizhaeva and Wang studied how liquidity recovers.",
+      "That recovery shapes the cost of trading."
+    ],
+    [
+      "Gatheral studied trading costs on a round trip.",
+      "Which combinations of impact and decay keep the expected cost nonnegative?"
+    ],
+    [
+      "Now hold fundamentals fixed. Each sale funds an equal purchase.",
+      "The group balances every asset in dollars.",
+      "Can every price still fall? How much trading would it take?"
+    ]
+  ],
+  [
+    [
+      "Romer showed how trading can reveal information.",
+      "Here, three assets have fixed benchmarks.",
+      "A group funds each purchase with an equal sale."
+    ],
+    [
+      "Follow the dollars over nine transfers.",
+      "For every asset, the group ends up buying exactly as many dollars as it sells.",
+      "Where do the prices finish?"
+    ],
+    [
+      "In this example, all three prices fall.",
+      "Reverse the order of the same transfers, keeping every arrow pointed the same way.",
+      "Now all three prices rise."
+    ],
+    [
+      "Later trading lets earlier price changes fade.",
+      "The final balances leave out that history.",
+      "In a separate ten-asset construction, every price can even fall by half."
+    ],
+    [
+      "Which losses can trading produce under fixed rules?",
+      "This is a question of reachability.",
+      "A forecast would also need a model of how traders choose their paths."
+    ]
+  ],
+  [
+    [
+      "Start with a price of one. Buy twenty cents of asset B.",
+      "The price rises to about 1.18."
+    ],
+    [
+      "Now pause. Time passes, but the price stays still.",
+      "In this model, recovery runs on trading activity."
+    ],
+    [
+      "Sell twenty cents of B.",
+      "During the sale, recovery pulls the price toward its benchmark.",
+      "Part of the earlier rise has faded by the time the sale ends."
+    ],
+    [
+      "The dollar balance is zero. The price is about 3.3% lower.",
+      "Does that give the traders a free profit?"
+    ],
+    [
+      "The same dollars bought and sold different share counts.",
+      "Now suppose the group restores its shares.",
+      "Starting at the benchmark, that round trip cannot earn a cash profit."
+    ]
+  ],
+  [
+    [
+      "Here are nine transfers between three assets, executed one at a time.",
+      "Each moves two cents. Watch what happens to asset B."
+    ],
+    [
+      "Move right whenever B trades.",
+      "Move up for a purchase and down for a sale.",
+      "This curve tracks net purchases against B’s own trading activity."
+    ],
+    [
+      "The balance returns to zero.",
+      "Count the area above zero as positive and the area below as negative.",
+      "Here the positive part is larger."
+    ],
+    [
+      "Reverse the order without changing the direction of any transfer.",
+      "The signed area changes sign exactly.",
+      "At low turnover, that area gives the leading term in the log loss."
+    ],
+    [
+      "The area predicts a loss of four log basis points.",
+      "The price equation gives about 3.77.",
+      "The gap shrinks as the trades get smaller."
+    ]
+  ],
+  [
+    [
+      "Take ten assets with constant impact per share.",
+      "Their squared price ratios sum to at least one.",
+      "A seventy percent fall in all ten would break that bound."
+    ],
+    [
+      "All ten can fall by half.",
+      "Rotate the largest weight and adjust the timing to balance every dollar ledger."
+    ],
+    [
+      "Now let one asset absorb the proceeds.",
+      "How close to zero can the other nine go with fixed resources?"
+    ],
+    [
+      "The exponent p controls the impact of selling one share.",
+      "This integral bounds the shares required from below.",
+      "Below one, the integral stays finite, even as the price approaches zero."
+    ],
+    [
+      "At one, every halving adds the same amount to the bound.",
+      "The bound grows logarithmically. Above one, it grows faster.",
+      "Only below one can suitable recovery allow arbitrarily deep losses with fixed resources."
+    ]
+  ],
+  [
+    [
+      "Suppose we want every asset to fall by a small amount.",
+      "How much trading is needed?",
+      "Double every transfer in one closed sequence."
+    ],
+    [
+      "Both axes of the trading path double.",
+      "Its signed area quadruples.",
+      "At low turnover, that gives roughly four times the loss."
+    ],
+    [
+      "Can every asset have positive signed area?",
+      "With two-way trades, look at the network.",
+      "Each connected component must have at least three assets.",
+      "That condition also suffices."
+    ],
+    [
+      "Assume positive capacity. No intermediate price equality or session rule binds.",
+      "Minimum turnover scales with the square root of a small loss target.",
+      "Four times the target takes about twice the turnover."
+    ],
+    [
+      "For two assets at half coverage, the leading areas cancel in the mean.",
+      "The exponent can change to one third or one quarter."
+    ]
+  ],
+  [
+    [
+      "Obizhaeva and Wang studied how liquidity recovers after a trade.",
+      "Here a price rises above its benchmark.",
+      "What happens when trading stops?"
+    ],
+    [
+      "With activity alone, the price stands still.",
+      "Add a calendar clock, and the gap shrinks during the pause.",
+      "Does the possibility of a market-wide loss survive?"
+    ],
+    [
+      "Use one calendar rate for all assets.",
+      "Cover the network with trading triangles.",
+      "On each triangle, nine equal transfers at a constant rate cancel the calendar moment."
+    ],
+    [
+      "Join the patterns. Every asset has positive area and can lose value.",
+      "Minimum turnover still has the order of the square root of a small target."
+    ],
+    [
+      "Different recovery rates can change that conclusion.",
+      "In this two-asset example, unequal clocks give a first-order effect.",
+      "Both losses are now proportional to turnover at leading order."
+    ]
+  ],
+  [
+    [
+      "All three assets must lose at least two log basis points.",
+      "After eight trades, two dollar balances remain open."
+    ],
+    [
+      "The absolute balances add up to four cents.",
+      "Each cent transferred clears at most two cents of imbalance."
+    ],
+    [
+      "Sell two cents of B to buy C.",
+      "All three losses meet the target and every balance closes.",
+      "The distance was exactly two cents."
+    ],
+    [
+      "Can identical prices hide different distances?",
+      "Compare two markets at the same time.",
+      "The first waits. The second trades sixty cents, then reverses just enough to restore every price."
+    ],
+    [
+      "In the first market, nine trades of two cents suffice.",
+      "So eighteen cents is an upper bound.",
+      "In the second, settling the balances alone takes over twenty-two cents.",
+      "Same prices. Different distances."
+    ]
+  ],
+  [
+    [
+      "Give ten assets hypothetical daily price limits.",
+      "Each band extends 25% either way from the previous close.",
+      "How many can close at the floor twice?"
+    ],
+    [
+      "Form five pairs.",
+      "In each pair, one price closes at 75%, then 56.25%.",
+      "The five compensators pass four cents each around a cycle."
+    ],
+    [
+      "Could all ten do it?",
+      "If all ten end day one at the floor, the next ceiling is below the benchmark.",
+      "The sum of squares cannot fall. At least one price must stay flat or rise."
+    ],
+    [
+      "Five are possible. Ten are impossible.",
+      "Six through nine remain open in the paper."
+    ],
+    [
+      "A path proves possibility. A bound can rule a target out.",
+      "Distance measures the trading still needed.",
+      "A forecast would also need to explain why traders choose those paths."
+    ]
+  ]
+]

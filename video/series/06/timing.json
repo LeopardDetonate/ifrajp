@@ -1,0 +1,125 @@
+{
+  "starts": [
+    0,
+    277,
+    547,
+    858,
+    1117
+  ],
+  "frames": 1440,
+  "cues": [
+    {
+      "scene": 0,
+      "text": "Obizhaeva and Wang studied how liquidity recovers after a trade.",
+      "frame": 0,
+      "end": 128,
+      "begin_sample": 2558,
+      "end_sample": 121737
+    },
+    {
+      "scene": 0,
+      "text": "Here a price rises above its benchmark.",
+      "frame": 128,
+      "end": 210,
+      "begin_sample": 130581,
+      "end_sample": 203682
+    },
+    {
+      "scene": 0,
+      "text": "What happens when trading stops?",
+      "frame": 210,
+      "end": 277,
+      "begin_sample": 214628,
+      "end_sample": 265670
+    },
+    {
+      "scene": 1,
+      "text": "With activity alone, the price stands still.",
+      "frame": 277,
+      "end": 355,
+      "begin_sample": 279580,
+      "end_sample": 348684
+    },
+    {
+      "scene": 1,
+      "text": "Add a calendar clock, and the gap shrinks during the pause.",
+      "frame": 355,
+      "end": 448,
+      "begin_sample": 357573,
+      "end_sample": 441699
+    },
+    {
+      "scene": 1,
+      "text": "Does the possibility of a market-wide loss survive?",
+      "frame": 448,
+      "end": 547,
+      "begin_sample": 452313,
+      "end_sample": 536441
+    },
+    {
+      "scene": 2,
+      "text": "Use one calendar rate for all assets.",
+      "frame": 547,
+      "end": 619,
+      "begin_sample": 549706,
+      "end_sample": 612374
+    },
+    {
+      "scene": 2,
+      "text": "Cover the network with trading triangles.",
+      "frame": 619,
+      "end": 697,
+      "begin_sample": 621432,
+      "end_sample": 691045
+    },
+    {
+      "scene": 2,
+      "text": "On each triangle, nine equal transfers at a constant rate cancel the calendar moment.",
+      "frame": 697,
+      "end": 858,
+      "begin_sample": 701293,
+      "end_sample": 847489
+    },
+    {
+      "scene": 3,
+      "text": "Join the patterns. Every asset has positive area and can lose value.",
+      "frame": 858,
+      "end": 986,
+      "begin_sample": 860503,
+      "end_sample": 979872
+    },
+    {
+      "scene": 3,
+      "text": "Minimum turnover still has the order of the square root of a small target.",
+      "frame": 986,
+      "end": 1117,
+      "begin_sample": 990096,
+      "end_sample": 1106972
+    },
+    {
+      "scene": 4,
+      "text": "Different recovery rates can change that conclusion.",
+      "frame": 1117,
+      "end": 1206,
+      "begin_sample": 1119856,
+      "end_sample": 1199008
+    },
+    {
+      "scene": 4,
+      "text": "In this two-asset example, unequal clocks give a first-order effect.",
+      "frame": 1206,
+      "end": 1326,
+      "begin_sample": 1208483,
+      "end_sample": 1319921
+    },
+    {
+      "scene": 4,
+      "text": "Both losses are now proportional to turnover at leading order.",
+      "frame": 1326,
+      "end": 1440,
+      "begin_sample": 1330141,
+      "end_sample": 1429860
+    }
+  ],
+  "master_sha256": "4ac492db96dfaae48f0a06d2f036f38397d10304f531c37180b4c3fe3632c9bf"
+}

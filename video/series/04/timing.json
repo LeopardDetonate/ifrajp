@@ -1,0 +1,117 @@
+{
+  "starts": [
+    0,
+    296,
+    503,
+    705,
+    1054
+  ],
+  "frames": 1440,
+  "cues": [
+    {
+      "scene": 0,
+      "text": "Take ten assets with constant impact per share.",
+      "frame": 0,
+      "end": 96,
+      "begin_sample": 3777,
+      "end_sample": 86752
+    },
+    {
+      "scene": 0,
+      "text": "Their squared price ratios sum to at least one.",
+      "frame": 96,
+      "end": 188,
+      "begin_sample": 99945,
+      "end_sample": 178343
+    },
+    {
+      "scene": 0,
+      "text": "A seventy percent fall in all ten would break that bound.",
+      "frame": 188,
+      "end": 296,
+      "begin_sample": 193591,
+      "end_sample": 282311
+    },
+    {
+      "scene": 1,
+      "text": "All ten can fall by half.",
+      "frame": 296,
+      "end": 360,
+      "begin_sample": 299655,
+      "end_sample": 351051
+    },
+    {
+      "scene": 1,
+      "text": "Rotate the largest weight and adjust the timing to balance every dollar ledger.",
+      "frame": 360,
+      "end": 503,
+      "begin_sample": 365531,
+      "end_sample": 489457
+    },
+    {
+      "scene": 2,
+      "text": "Now let one asset absorb the proceeds.",
+      "frame": 503,
+      "end": 586,
+      "begin_sample": 507019,
+      "end_sample": 576162
+    },
+    {
+      "scene": 2,
+      "text": "How close to zero can the other nine go with fixed resources?",
+      "frame": 586,
+      "end": 705,
+      "begin_sample": 591649,
+      "end_sample": 691169
+    },
+    {
+      "scene": 3,
+      "text": "The exponent p controls the impact of selling one share.",
+      "frame": 705,
+      "end": 818,
+      "begin_sample": 708845,
+      "end_sample": 808586
+    },
+    {
+      "scene": 3,
+      "text": "This integral bounds the shares required from below.",
+      "frame": 818,
+      "end": 916,
+      "begin_sample": 821932,
+      "end_sample": 906375
+    },
+    {
+      "scene": 3,
+      "text": "Below one, the integral stays finite, even as the price approaches zero.",
+      "frame": 916,
+      "end": 1054,
+      "begin_sample": 921480,
+      "end_sample": 1040585
+    },
+    {
+      "scene": 4,
+      "text": "At one, every halving adds the same amount to the bound.",
+      "frame": 1054,
+      "end": 1152,
+      "begin_sample": 1057774,
+      "end_sample": 1142759
+    },
+    {
+      "scene": 4,
+      "text": "The bound grows logarithmically. Above one, it grows faster.",
+      "frame": 1152,
+      "end": 1268,
+      "begin_sample": 1156023,
+      "end_sample": 1258152
+    },
+    {
+      "scene": 4,
+      "text": "Only below one can suitable recovery allow arbitrarily deep losses with fixed resources.",
+      "frame": 1268,
+      "end": 1440,
+      "begin_sample": 1273526,
+      "end_sample": 1426471
+    }
+  ],
+  "master_sha256": "b9ae374d9631000dae52487aa0c3e6d5117f7fc63f5884886110fd9bcf870d64"
+}
